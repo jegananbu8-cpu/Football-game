@@ -1,0 +1,8 @@
+{
+  "name": "ULTIMATE FOOTBALL CHAMPIONSHIP",
+  "description": "Playable 3D football championship with 11v11 matches, knockout tournaments, penalty shootouts, practice mode, tactical formations, and Web Audio stadium soundscapes.",
+  "requestFramePermissions": [],
+  "majorCapabilities": [
+    "MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"
+  ]
+}
